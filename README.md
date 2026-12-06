@@ -4,21 +4,12 @@
 
 My professional journey began as a Japanese–Spanish interpreter based in Mexico.
 
-My purpose remains the same: to facilitate communication and mutual understanding across cultures.
+My purpose remains the same: to facilitate communication and mutual understanding across cultures. What continues to evolve is how I pursue it.
 
-What continues to evolve is how I pursue it.
+I'm currently learning, experimenting, and exploring how technology, AI, and design can create new ways to connect cultures and make knowledge more accessible.
 
-## Current Focus
+## Let's Connect
 
-- Artificial intelligence & automation
-- Digital products & knowledge systems
-- Cross-cultural communication
-- Design & cultural accessibility
+I'm open to exchanging ideas, learning from others, and exploring meaningful collaborations.
 
-## Languages
-
-Japanese · Spanish · English
-
----
-
-*Same purpose. Evolving tools. New possibilities.*
+**Languages:** Japanese · Spanish · English
